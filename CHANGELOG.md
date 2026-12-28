@@ -11,6 +11,12 @@ All notable changes to RackSmith are documented here. Format follows
 > pre-release work tracked on `main`. See
 > [`.plans/2026-04-18/01-new-direction-full-build.md`](.plans/2026-04-18/01-new-direction-full-build.md).
 
+### Security — dependency updates (2026-12-27, #41)
+- Build, test and transitive packages moved to patched in-range versions:
+  `vitest` + `@vitest/coverage-v8` 4.1.12, `vite` 8.4.6, `postcss` 8.5.35,
+  `fast-uri` 3.1.9, `nanoid` 3.3.20, `source-map-js` 1.3.0, `kysely` 0.28.21,
+  `semver` 7.8.6, `baseline-browser-mapping` 2.11.46. No app code changed.
+
 ### Added — Phase 13: Stripe billing
 - **Hosted-only paid tiers go live** — Pro and Business plans are now real,
   not "join the waitlist" placeholders. Free tier remains free forever.
